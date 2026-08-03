@@ -83,8 +83,9 @@ Nothing extra leaves your machine.
 **Token cost?** The session-start context block is roughly 500–1000 tokens per
 session. Negligible on any plan.
 
-**Can I use an existing vault?** Yes — point the installer at it. The scaffold
-folders are added alongside your notes; nothing is modified.
+**Can I use an existing vault?** Yes — point the installer at it. Missing
+scaffold folders are created alongside your notes; any file that already exists
+(including your vault's `CLAUDE.md`) is skipped, never overwritten.
 
 **Semantic search?** Optional follow-up once your vault has content — see the
 last section of `SETUP.md`.

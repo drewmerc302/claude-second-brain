@@ -74,7 +74,13 @@ Record the chosen path **with forward slashes**. It is used in every later phase
 
 Copy the contents of this repo's `vault-scaffold/` directory into `<vault>`
 (the `CLAUDE.md`, `_templates/`, and all the empty folders — `.gitkeep` files can
-be skipped or copied, they're harmless). Result:
+be skipped or copied, they're harmless).
+
+**If the target is an existing vault: NEVER overwrite a file that already exists.**
+Create missing folders, copy only files that are absent (an existing vault
+`CLAUDE.md` in particular must be left untouched — tell the user it was skipped
+and point them at the scaffold copy in this repo if they want to merge by hand).
+Result:
 
 ```
 <vault>/
