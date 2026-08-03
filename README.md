@@ -30,7 +30,7 @@ detects your platform and does the right thing.
 ## Install
 
 ```
-git clone https://github.com/drewmerc/claude-second-brain
+git clone https://github.com/drewmerc302/claude-second-brain
 cd claude-second-brain
 claude "Read SETUP.md and follow it to install my second brain."
 ```
